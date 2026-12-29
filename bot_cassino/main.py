@@ -2,7 +2,7 @@ import discord
 from discord.ext import commands
 from blackjack import blackjack_jogo
 
-TOKEN = ""
+TOKEN = "token do bot aqui"
 
 intents = discord.Intents.default()
 intents.members = True
@@ -18,10 +18,6 @@ async def on_ready():
 async def reiniciar(ctx):
     await ctx.send("Reiniciando o bot... 👋")
     await bot.close() 
-
-@bot.command()
-async def ola(ctx):
-    await ctx.send("Olá mundo!")
 
 # --------------------------- Vinte e um
 
