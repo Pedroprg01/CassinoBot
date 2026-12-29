@@ -1,0 +1,70 @@
+{
+    "baralho": {
+        "espadas": [2, 3, 4, 5, 6, 7, 8, 9, 10, "J", "Q", "K", "A"],
+        "copas": [2, 3, 4, 5, 6, 7, 8, 9, 10, "J", "Q", "K", "A"],
+        "ouros": [2, 3, 4, 5, 6, 7, 8, 9, 10, "J", "Q", "K", "A"],
+        "paus": [2, 3, 4, 5, 6, 7, 8, 9, 10, "J", "Q", "K", "A"]
+    },
+    "posicao": { 
+        "paus": {
+            "2_paus": "carta_02.png",
+            "3_paus": "carta_03.png",
+            "4_paus": "carta_04.png",
+            "5_paus": "carta_05.png",
+            "6_paus": "carta_06.png",
+            "7_paus": "carta_07.png",
+            "8_paus": "carta_08.png",
+            "9_paus": "carta_09.png",
+            "10_paus": "carta_10.png",
+            "J_paus": "carta_11.png",
+            "Q_paus": "carta_12.png",
+            "K_paus": "carta_13.png",
+            "A_paus": "carta_14.png"
+        },
+        "espadas": {
+            "2_espadas": "carta_16.png",
+            "3_espadas": "carta_17.png",
+            "4_espadas": "carta_18.png",
+            "5_espadas": "carta_19.png",
+            "6_espadas": "carta_20.png",
+            "7_espadas": "carta_21.png",
+            "8_espadas": "carta_22.png",
+            "9_espadas": "carta_23.png",
+            "10_espadas": "carta_24.png",
+            "J_espadas": "carta_25.png",
+            "Q_espadas": "carta_26.png",
+            "K_espadas": "carta_27.png",
+            "A_espadas": "carta_28.png"
+        },
+        "copas": {
+            "2_copas": "carta_30.png",
+            "3_copas": "carta_31.png",
+            "4_copas": "carta_32.png",
+            "5_copas": "carta_33.png",
+            "6_copas": "carta_34.png",
+            "7_copas": "carta_35.png",
+            "8_copas": "carta_36.png",
+            "9_copas": "carta_37.png",
+            "10_copas": "carta_38.png",
+            "J_copas": "carta_39.png",
+            "Q_copas": "carta_40.png",
+            "K_copas": "carta_41.png",
+            "A_copas": "carta_42.png"
+        },
+        "ouros": {
+            "2_ouros": "carta_44.png",
+            "3_ouros": "carta_45.png",
+            "4_ouros": "carta_46.png",
+            "5_ouros": "carta_47.png",
+            "6_ouros": "carta_48.png",
+            "7_ouros": "carta_49.png",
+            "8_ouros": "carta_50.png",
+            "9_ouros": "carta_51.png",
+            "10_ouros": "carta_52.png",
+            "J_ouros": "carta_53.png",
+            "Q_ouros": "carta_54.png",
+            "K_ouros": "carta_55.png",
+            "A_ouros": "carta_56.png"
+        }
+    }
+}
